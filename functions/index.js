@@ -12,10 +12,10 @@ const { errorHandler } = require("./src/middlewares/errorHandler");
 const allowedOrigins = [
   "http://localhost:3000",
   "http://127.0.0.1:3000",
-  "https://odontoimagen-client.vercel.app",
-  "https://odontoimagen-client-dev.vercel.app",
-  "https://odontoimagen-backoffice.vercel.app",
-  "https://odontoimagen-backoffice-dev.vercel.app",
+  "https://coides-client.vercel.app",
+  "https://coides-client-dev.vercel.app",
+  "https://coides-backoffice.vercel.app",
+  "https://coides-backoffice-dev.vercel.app",
 ];
 
 const corsOptions = {
