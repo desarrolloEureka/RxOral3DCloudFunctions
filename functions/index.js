@@ -6,14 +6,16 @@ const express = require("express");
 require("dotenv").config();
 
 const { authRouter } = require("./src/endpoints/auth");
-const { helisaRouter } = require("./src/endpoints/helisa"); 
+// const { helisaRouter } = require("./src/endpoints/helisa"); 
 const { errorHandler } = require("./src/middlewares/errorHandler");
 
 const allowedOrigins = [
   "http://localhost:3000",
   "http://127.0.0.1:3000",
-  "https://rx-country-client.vercel.app",
-  "https://rx-country-client-dev.vercel.app",
+  "https://odontoimagen-client.vercel.app",
+  "https://odontoimagen-client-dev.vercel.app",
+  "https://odontoimagen-backoffice.vercel.app",
+  "https://odontoimagen-backoffice-dev.vercel.app",
 ];
 
 const corsOptions = {
@@ -31,7 +33,7 @@ app.use(cors(corsOptions));
 app.use(express.json());
 
 app.use("/auth", authRouter);
-app.use("/helisa", helisaRouter); 
+// app.use("/helisa", helisaRouter); 
 app.use(errorHandler);
 
 module.exports = {
