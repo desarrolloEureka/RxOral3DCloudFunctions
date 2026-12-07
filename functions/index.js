@@ -12,10 +12,10 @@ const { errorHandler } = require("./src/middlewares/errorHandler");
 const allowedOrigins = [
   "http://localhost:3000",
   "http://127.0.0.1:3000",
-  "https://coides-client.vercel.app",
-  "https://coides-client-dev.vercel.app",
-  "https://coides-backoffice.vercel.app",
-  "https://coides-backoffice-dev.vercel.app",
+  "https://rx-oral-3d-client.vercel.app",
+  "https://rx-oral-3d-client-dev.vercel.app",
+  "https://rx-oral-3d-backoffice.vercel.app",
+  "https://rx-oral-3d-backoffice-dev.vercel.app",
 ];
 
 const corsOptions = {
